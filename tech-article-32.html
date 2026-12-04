@@ -120,7 +120,7 @@
 完全背包与01背包的区别在于它每样物品可以选无数次，但它的状态转移方程和01背包有不同。我们可以列出状态转移方程：f[i][j]=max(f[i-1][j-k<em>yi]+k</em>xi)（这里的k是指购买了k件i物品，是for循环中的变量），这样做的时间复杂度为O(n3)，明显偏慢了。但是我们还有下面的优化：f[i][j]=max(f[i-1][j],f[i][j-yi]+xi)，因为我们在进行这次转移前就已经充分的考虑了。这个优化必须自己想清楚。</p>
 <h1>代码实现</h1>
 <p>来看一个01背包问题：<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/w8ohit.png" alt="170104443" /><br />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/w8ohit.png" alt="170104443" /><br />
 很明显，这是一道背包题。直接看代码：</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;
 int n,m,a[105],dp[105][1005];//n、m、a如题意，dp指上文中i
@@ -141,7 +141,7 @@ int main(){
 <p>背包问题是DP中较为简单的一类，要想学好DP，就应该多刷题，以此总结经验。我是faryou，再见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

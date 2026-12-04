@@ -116,7 +116,7 @@
 <p>今天我们学习另一种DP——区间DP。</p>
 <h1>程序设计思路</h1>
 <p>（由于无法从概念上描述题意，这里直接放题目~）<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/x58tmy.png" alt="864247985" />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/x58tmy.png" alt="864247985" />
 题意很好理解，要求我们求出合并所有石堆的最小代价。<br />
 首先思考一维DP式，很容易想到将dp[i]定义为合并从第一堆石子到第i堆石子所花费的代价。但是，状态转移方程怎么办？！由于本题中合并的顺序不唯一，第一堆石子也有可能最后合并，所以这个方法不可行。<br />
 这个时候我们需要思考一下：某个区间的最小代价一定是这个区间分为2个区间后这两个区间的代价之和。这样我们可以得到二维DP的定义：dp[i][j]代表从第i堆到第j堆石子合并所需要的最小代价。然后再思考，不难得到：我们可以对某个区间进行分割，这个分割点就是我们要去找的。故我们可以列出以下方程：dp[i][j]=min(dp[i][j],dp[i][i+k]+dp[i+k+1][j]+s[j]-s[i-1]（s[i]为从第一堆石子到第i堆石子代价的前缀和，用来累加代价，自行理解，另外需要预处理）。最后一个问题：dp[i][j]如何初始化？首先如果只有一堆那合并的代价为0，故dp[i][i]=0，而由于我们求最小代价，dp[i]<a href="i!=j">j</a>可以初始化成一个很大的数，方便比较操作。</p>
@@ -151,7 +151,7 @@ main(){
 <p>区间DP没有变式，其O(n^3)的时间复杂度也无法进行优化，理解即可。我是faryou，再见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

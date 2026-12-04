@@ -121,7 +121,7 @@
 <p>在解决具有嵌套性质的问题时，尤其是当n的值不同，且各个答案之间有关联的问题时，列出一个正确的递推式，就几乎等于解决了问题，不必进行暴力搜索等操作。<br />
 由于直接讲解比较抽象，所以我们直接来看题目。</p>
 <h1>代码实现</h1>
-<p><img src="https://pic.faryou.eu.org/i/2026/08/11/w7d40z.png" alt="739677386" /><br />
+<p><img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/w7d40z.png" alt="739677386" /><br />
 可以看到，这道题要求我们计算走楼梯的步数。很显然，如果我们使用搜索来解题，那么速度将会偏慢，导致TLE。所以，这里我们使用递推来解决问题。<br />
 由题意，可知走到第x个台阶，一定是从第i-1个台阶或从第i-2个台阶出发。由此，我们可以列出方程：f[x]=f[x-1]+f[x-2]（f[x]表示走到第x个台阶的方案总数）。<br />
 列出方程后，我们只需要找到这个方程的初始状态就可以求解了。而不难看出f[1]=1，f[2]=2。问题解决！<br />
@@ -153,7 +153,7 @@ int main(){
 <p>递推是一个极为重要的方法，后面要学习的DP（动态规划）本质上就是分类讨论列出不同情况下的状态转移方程。我是faryou，下次见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

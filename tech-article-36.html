@@ -116,7 +116,7 @@
 <p>搜索是算法学习者经常会用的一种算法，本质上是暴力算法的一种优化。我们在初期经常会用到BFS和DFS。今天我们来学习DFS。</p>
 <h1>什么是递归</h1>
 <p>简单来说，就是函数自己调用自己。因为函数在运行过程中产生的数据通常是存放在栈中的，所以它可以在递归开始返回后将最后一次入栈的数据出栈，再回到上一个程序。来看一个具体的例子：<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/wcn2u0.png" alt="3887289416" /><br />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/wcn2u0.png" alt="3887289416" /><br />
 本题很简单，但是也可以不用循环做，可以使用递归：</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;
 
@@ -135,13 +135,13 @@ int main(){
 需要注意的是，递归在使用过程中会有损耗，故在时间复杂度相同时会慢于普通循环。</p>
 <h1>程序设计思路</h1>
 <p>首先我们要明白搜索都是基于树论的。你想要使用搜索，就必须先自己构造出一棵树。<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/wcoh03.png" alt="1866550706" /><br />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/wcoh03.png" alt="1866550706" /><br />
 如上图所示，就是一棵树的图形表示。<br />
 与BFS不同，DFS的原则是“不撞南墙不回头”，因此如果使用DFS对上面的树进行搜索，顺序应该是：2→7→1→6→5→3→8→9→4。<br />
 由于图片中展示的是一棵二叉树，而实际问题中树的子树数量不是固定的，所以通常会使用递归的方式写程序。</p>
 <h1>代码实现</h1>
 <p>下面是一个例子：<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/x2rz6r.png" alt="4135955353" /><br />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/x2rz6r.png" alt="4135955353" /><br />
 这是一道典型的DFS的题目。在这题中，由于两个皇后肯定不会在同一行，我们可以对每一行可能出现的情况进行枚举，再进行判断。于是问题就变成了要遍历n棵n叉树并判断。下面是代码——</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;
 using namespace std;
@@ -177,7 +177,7 @@ int main(){
     return 0;
 }</code></pre>
 <p>这里我们使用递归不断调用自己，达到一个函数搞定的效果。再来看一个例子：<br />
-<img src="https://pic.faryou.eu.org/i/2026/08/11/wac5xo.png" alt="3491630200" /><br />
+<img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/wac5xo.png" alt="3491630200" /><br />
 这题也是经典的地图搜索题，上代码：</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;
 
@@ -267,7 +267,7 @@ int main(){
 <p>从理论上来说，DFS和DP问题是可以互相转化的，只要学好一个，两者的问题都能解决。所以，如果你还在为了列出状态转移方程而苦恼，不妨试试用DFS的思路去思考DP问题。不过，普通的DFS容易因循环过多而爆栈，为了解决这个问题，我们需要用到优化版DFS——记忆化DFS。我是faryou，再见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

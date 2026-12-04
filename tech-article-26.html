@@ -124,7 +124,7 @@
 </blockquote>
 <p>以上是一个很简单的贪心问题“硕鼠的交易”。很显然，我们要选择单价最为便宜的第二只硕鼠的单价进行交易，但因为第二只硕鼠总共只有10斤苹果，因此我们在买完了第二只硕鼠的苹果之后还需要再买价格第二便宜的第三只硕鼠的2斤苹果。</p>
 <h1>代码实现</h1>
-<p><img src="https://pic.faryou.eu.org/i/2026/08/11/w5p4c5.png" alt="3241182464" />
+<p><img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/w5p4c5.png" alt="3241182464" />
 这题名叫删数问题。讲一下思路：因为要删到最小数，所以可以从左到右依次判断，如果左侧数大于右侧数，则删左侧数。之后继续判断。如果最后一个数最大，则删这个数。这种做法的思路就是使高位数小，整个数便也小了。这是贪心的思想。下面是代码实现：</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;//定义头文件
 using namespace std;
@@ -162,7 +162,7 @@ int main(){
 <p>贪心算法本身不难，就是在某些解题思路上要大胆一些（多贪心）。在编写C++程序时，使用C风格也是一个不错的选择。我是faryou，再见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

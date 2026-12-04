@@ -112,7 +112,73 @@
                 网友小宋            </a>
         </li>
     </ul></div>
-    <div id="content"><div id="article_list"><div class="diary-article" id="article-3"><h2><a href="#article-3">从C++退化到C语言</a></h2><h4>时间：2024-09-30 21:20:00</h4><div class="article-content"><p>本来呢，信奥比赛都采用C++，但是我习惯了C语言的码风，对于STL库也不太了解，于是就。。。cout、cin用printf/puts、scanf代替，遇到需要用STL库里的队列之类就手搓
+    <div id="content"><div id="article_list"><div class="diary-article" id="article-5"><h2><a href="#article-5">首过洛谷绿题~</a></h2><h4>时间：2024-10-02 13:46:00</h4><div class="article-content"><p>题目：<a href="https://www.luogu.com.cn/problem/P1189">https://www.luogu.com.cn/problem/P1189</a><br />
+代码：</p>
+<pre><code class="language-c">#include&lt;stdio.h&gt;
+int r,c,n,a,b,iq[1010];
+char Map[55][55],input[6];
+bool ans[55][55],flag[55][55][1010];
+void dfs(int num,int x,int y){
+    if(flag[x][y][num]) return ;
+    if(num&gt;=n){
+        ans[x][y]=true;
+        return ;
+    }
+    int i=x,j=y;
+    if(iq[num]==1) while(1){
+        j++;
+        if(j&gt;=c || Map[x][j]=='X') break;
+        dfs(num+1,x,j);
+    }
+    if(iq[num]==2) while(1){
+        i++;
+        if(i&gt;=r || Map[i][y]=='X') break;
+        dfs(num+1,i,y);
+    }
+    if(iq[num]==3) while(1){
+        j--;
+        if(j&lt;0 || Map[x][j]=='X') break;
+        dfs(num+1,x,j);
+    }
+    if(iq[num]==4) while(1){
+        i--;
+        if(i&lt;0 || Map[i][y]=='X') break;
+        dfs(num+1,i,y);
+    }
+    flag[x][y][num]=true;
+    return ;
+}
+int main(){
+    scanf("%d%d",&amp;r,&amp;c);
+    for(int i=0;i&lt;r;i++) for(int j=0;j&lt;c;j++) ans[i][j]=false; 
+    for(int i=0;i&lt;r;i++) scanf("%s",Map[i]);
+    for(int i=0;i&lt;r;i++) for(int j=0;j&lt;c;j++) if(Map[i][j]=='*'){
+        a=i;
+        b=j;
+    }
+    scanf("%d",&amp;n);
+    for(int i=0;i&lt;r;i++) for(int j=0;j&lt;c;j++) for(int k=0;k&lt;n;k++) flag[i][j][k]=false;
+    for(int i=0;i&lt;n;i++){
+        scanf("%s",input);
+        if(input[0]=='E') iq[i]=1;
+        if(input[0]=='S') iq[i]=2;
+        if(input[0]=='W') iq[i]=3;
+        if(input[0]=='N') iq[i]=4;
+    }
+    dfs(0,a,b);
+    for(int i=0;i&lt;r;i++){
+        for(int j=0;j&lt;c;j++){
+            if(Map[i][j]=='X') printf("X");
+            else if(ans[i][j]) printf("*");
+            else printf(".");
+        }
+        printf("\n");
+    }
+    return 0;
+}</code></pre>
+<p>开心一整天~</p></div></div><div class="diary-article" id="article-4"><h2><a href="#article-4">出去走走散散心</a></h2><h4>时间：2024-10-01 17:22:00</h4><div class="article-content"><p>今天国庆节，外面飘着丝丝的秋雨，秋风刮得很大<br />
+出门到小区里走了走，在秋风和秋雨中看看小区里高大的老树、老旧的房屋，以及穿小区而过的那条河，心中不免有一种苍桑之感。。。<br />
+还是要写作业。。。</p></div></div><div class="diary-article" id="article-3"><h2><a href="#article-3">从C++退化到C语言</a></h2><h4>时间：2024-09-30 21:20:00</h4><div class="article-content"><p>本来呢，信奥比赛都采用C++，但是我习惯了C语言的码风，对于STL库也不太了解，于是就。。。cout、cin用printf/puts、scanf代替，遇到需要用STL库里的队列之类就手搓
 这几天干脆直接上C语言了，用的还是最古老的C89，大概长下面这样：</p>
 <pre><code class="language-c">#include&lt;stdio.h&gt;
 //变量、函数、对象声明
@@ -126,7 +192,7 @@ main(){
 现在正在备战复赛~</p></div></div><div class="diary-article" id="article-1"><h2><a href="#article-1">日记开博！</a></h2><h4>时间：2024-09-16 17:45:00</h4><div class="article-content"><p>今天心血来潮建了日记站，希望可以坚持！</p></div></div></div><div id="article_jump"><a href="diary.html">&lt;&lt;</a> <a href="diary-11.html">&lt;</a> 第 12 页 / 共 12 页</div><div style="text-align:center; padding:20px 0; border-top:1px dashed #CCCCCC; margin-top:20px;"><a href="diary-comments.html" style="color:#999; font-size:13px; text-decoration:none;">日记留言板 →</a></div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

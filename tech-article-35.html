@@ -117,7 +117,7 @@
 <h1>程序设计思路</h1>
 <p>dijkstra基于贪心实现，又有点类似DP，其思路大致如下：先把起点到所有点的距离都设为inf（一个很大的数），然后在所有与起点相连接的边中找到最短的一条，将这个新的点作为起点，并更新从起点出发到这个点的最短距离，直到找到终点。这个逐步更新的操作被称为松弛。</p>
 <h1>代码实现</h1>
-<p><img src="https://pic.faryou.eu.org/i/2026/08/11/w9nkgu.png" alt="1872877840" />
+<p><img src="https://raw.githubusercontent.com/hf-faryou/i/main/2026/08/11/w9nkgu.png" alt="1872877840" />
 洛谷上还有一道数据随机的模板题，这题专卡SPFA，但对我们的dijskla没有影响，下面是代码：</p>
 <pre><code class="language-cpp">#include &lt;bits/stdc++.h&gt;
 #define inf 2147483647
@@ -176,7 +176,7 @@ int main(){
 <p>dijkstra不能处理重边，这一点在选择方法时需要注意。我是faryou，再见！</p></div><hr class="article-divider"><p class="back-link"><a href="tech.html">&larr; 返回技术分类</a></p></div><div id="comment_list"><h2>评论</h2><p style="color:#999; font-size:13px;">还没有评论。</p></div><div id="comment_submit" style="text-align:center; padding:20px; color:#999; font-size:13px; border-top:1px dashed #CCCCCC;">评论区已关闭（本页为静态备份）</div></div>
   </div>
   <div id="footer">
-    Copyright faryou's Blog. Some Rights Reserved | Powered by FYlog
+    Copyright faryou's Blog. Some Rights Reserved | Powered by <a href="https://gitee.com/faryou/fylog" target="_blank" style="color:#666; text-decoration:none;">FYlog</a>
   </div>
 </div>
 </body>

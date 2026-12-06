@@ -352,6 +352,7 @@
 }
 
 .article-content a {
+    font-size: 14px;
     color: #003366;
     text-decoration: underline;
 }

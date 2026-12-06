@@ -110,6 +110,22 @@
             <a href="https://xyzbz.cn" target="_blank" title="">
                 网友小宋            </a>
         </li>
+            <li>
+            <a href="https://liuz.cn" target="_blank" title="">
+                刘郎            </a>
+        </li>
+            <li>
+            <a href="https://zhujay.com" target="_blank" title="">
+                朱小呆            </a>
+        </li>
+            <li>
+            <a href="https://my1981.cn" target="_blank" title="">
+                似水流年            </a>
+        </li>
+            <li>
+            <a href="https://yayu.net" target="_blank" title="">
+                雅余            </a>
+        </li>
     </ul></div>
     <div id="content"><div class="diary-article" id="article-64"><h2>【汇编 - 功能】中断安装中断实现</h2><h4>时间：2026-04-11 16:42:00</h4><div class="article-category">分类：编程技术 → 汇编语言</div><div class="article-tags">标签：<a href="tech-tag-2-1.html">#汇编</a> <a href="tech-tag-6-1.html">#汇编 - 功能系列</a> </div><hr class="article-divider"><div class="article-content"><h1>前言</h1>
 <p>在8086汇编中，“中断安装中断”可以理解为通过一个自定义中断来统一管理其他中断服务程序的安装/卸载，实现中断向量的动态配置。以下是一个实现这一功能的代码，通过int 62h作为“中断安装中断”，支持注册新中断、卸载已有中断。</p>
